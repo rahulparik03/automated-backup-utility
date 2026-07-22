@@ -1,0 +1,2 @@
+logs/*.log
+!logs/sample_backup_run.log

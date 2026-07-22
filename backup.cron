@@ -1,0 +1,11 @@
+# Sample crontab entry for backup.sh
+#
+# Install with:  crontab backup.cron
+# (or copy the line below into `crontab -e`)
+#
+# Runs daily at 2:15 AM, backing up /home/appuser/data to /mnt/backups,
+# keeping 30 days of history. Both stdout/stderr are additionally
+# captured to a cron-specific log as a belt-and-braces measure, on top
+# of the script's own logging under <backup_dir>/logs/.
+
+15 2 * * * /opt/backup-utility/backup.sh /home/appuser/data /mnt/backups 30 >> /var/log/backup-utility/cron.log 2>&1

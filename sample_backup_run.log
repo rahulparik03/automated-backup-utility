@@ -1,0 +1,16 @@
+2026-07-22 04:06:08 [INFO] === Backup run started ===
+2026-07-22 04:06:08 [INFO] Source: /tmp/sample_source
+2026-07-22 04:06:08 [INFO] Destination: /tmp/backup_dest
+2026-07-22 04:06:08 [INFO] Retention: 30 days
+2026-07-22 04:06:08 [INFO] Compressing '/tmp/sample_source' -> '/tmp/backup_dest/.tmp_sample_source_20260722_040608.tar.gz'
+2026-07-22 04:06:08 [INFO] Verifying archive integrity
+2026-07-22 04:06:08 [INFO] Archive contains 4 entries, sha256=649017a34b8b9ae24b5fefe538348803eeae45a277a233d6ebf7b84f3d99d2a6
+2026-07-22 04:06:08 [INFO] Backup archive created: /tmp/backup_dest/sample_source_20260722_040608.tar.gz (4.0K)
+2026-07-22 04:06:08 [INFO] Applying retention policy: deleting archives older than 30 days
+2026-07-22 04:06:08 [INFO] Retention cleanup removed 0 old archive(s)
+2026-07-22 04:06:08 [INFO] === Backup run completed successfully ===
+2026-07-22 04:06:08 [INFO] === Backup run started ===
+2026-07-22 04:06:08 [INFO] Source: /tmp/does_not_exist
+2026-07-22 04:06:08 [INFO] Destination: /tmp/backup_dest
+2026-07-22 04:06:08 [INFO] Retention: 30 days
+2026-07-22 04:06:08 [ERROR] Source directory does not exist: /tmp/does_not_exist
